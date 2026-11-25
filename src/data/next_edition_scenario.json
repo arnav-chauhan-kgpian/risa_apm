@@ -1,0 +1,131 @@
+{
+  "scenario": {
+    "id": "delhi_ncr_2026",
+    "name": "Next Edition Plan: CampusFest Delhi NCR 2026",
+    "city": "Delhi NCR",
+    "city_justification": "Largest student hub in North India with 80+ universities (Delhi University, IIT Delhi, DTU, NSUT, JNU, Jamia, Amity, Ashoka, Shiv Nadar) and dense metro connectivity (Yellow, Magenta, Pink lines) connecting 450,000+ collegiate students.",
+    "venue": "Pragati Maidan / Bharat Mandapam Complex, New Delhi",
+    "venue_capacity": 8000,
+    "target_external_attendees": 3500,
+    "base_case_attendees": 2850,
+    "stretch_target_attendees": 3500,
+    "total_budget_inr": 350000,
+    "target_blended_cac": 100.0,
+    "assumed_show_up_rate": 82.5,
+    "status": "active"
+  },
+  "strategic_pillars": [
+    {
+      "name": "Inter-College Ambassador League (DU + Tech Hubs)",
+      "focus": "Contingent incentives, free charter buses for college societies with 50+ attendees",
+      "reallocation": "Doubled down (+\u20b923,000 from 2025)",
+      "budget_inr": 65000,
+      "projected_attendees": 450,
+      "projected_cac": 144.44
+    },
+    {
+      "name": "College Society Bilateral MoUs (DTU, NSUT, DU Cultural Councils)",
+      "focus": "Hosting official zonal prelims on partner campuses, converting competitor contingents into committed attendees",
+      "reallocation": "Aggressively scaled (+\u20b929,000 from 2025)",
+      "budget_inr": 60000,
+      "projected_attendees": 550,
+      "projected_cac": 109.09
+    },
+    {
+      "name": "Squad Pass Gamified Referral Engine",
+      "focus": "Squad of 4: refer 3 friends to unlock fast-track VIP gate entry & merch",
+      "reallocation": "Scaled (+\u20b916,000 from 2025)",
+      "budget_inr": 35000,
+      "projected_attendees": 400,
+      "projected_cac": 87.5
+    },
+    {
+      "name": "Metro Station Last-Mile Shuttles & Walk-in Hubs",
+      "focus": "Free EV shuttles from Supreme Court & Mandi House Metro stations with branding",
+      "reallocation": "New strategic initiative for Delhi NCR transit",
+      "budget_inr": 40000,
+      "projected_attendees": 350,
+      "projected_cac": 114.28
+    },
+    {
+      "name": "Delhi NCR Student Micro-Communities",
+      "focus": "Targeting Delhi anime clubs, gaming cafes, college rock societies, dance crews",
+      "reallocation": "Scaled (+\u20b914,000 from 2025)",
+      "budget_inr": 30000,
+      "projected_attendees": 250,
+      "projected_cac": 120.0
+    },
+    {
+      "name": "High-Intent Search & SEO Discovery",
+      "focus": "Organic search terms for Delhi college fests and competitions",
+      "reallocation": "Maintained lean baseline",
+      "budget_inr": 15000,
+      "projected_attendees": 200,
+      "projected_cac": 75.0
+    },
+    {
+      "name": "Paid Social Retargeting Only (Deprioritized)",
+      "focus": "Restricted strictly to 72-hour pre-event WhatsApp and retargeting reminders for unconfirmed registrants",
+      "reallocation": "Drastically cut (-\u20b973,000 from 2025)",
+      "budget_inr": 20000,
+      "projected_attendees": 120,
+      "projected_cac": 166.67
+    },
+    {
+      "name": "Performance-Linked Micro-Creators (Restructured)",
+      "focus": "Zero upfront fixed fees; pay \u20b950 per verified college check-in via custom QR code",
+      "reallocation": "Restructured (-\u20b934,000 from 2025)",
+      "budget_inr": 25000,
+      "projected_attendees": 180,
+      "projected_cac": 138.89
+    },
+    {
+      "name": "Organic Gate Walk-ins & Venue Spillover",
+      "focus": "Accompanied friends, evening music battle attendees",
+      "reallocation": "Venue operations",
+      "budget_inr": 0,
+      "projected_attendees": 200,
+      "projected_cac": 0.0
+    },
+    {
+      "name": "Dynamic Growth Scaling Buffer",
+      "focus": "Reserve capital deployed dynamically to top-performing channel at T-14 days",
+      "reallocation": "Contingency reserve",
+      "budget_inr": 60000,
+      "projected_attendees": 350,
+      "projected_cac": 171.43
+    }
+  ],
+  "projected_funnel": [
+    {
+      "stage": "Targeted Impressions",
+      "volume": 1500000,
+      "note": "High-intent campus WhatsApp and creator channels"
+    },
+    {
+      "stage": "Landing Page Sessions",
+      "volume": 48000,
+      "note": "Mobile-optimized 1-click registration"
+    },
+    {
+      "stage": "Identified Student Leads",
+      "volume": 5500,
+      "note": "Interactive prelims voting and early artist reveals"
+    },
+    {
+      "stage": "Completed Registrations",
+      "volume": 4800,
+      "note": "87.2% conversion rate from lead to registration"
+    },
+    {
+      "stage": "Confirmed Registrations",
+      "volume": 4250,
+      "note": "Automated WhatsApp ticket delivery & reminders"
+    },
+    {
+      "stage": "Verified Physical Attendees",
+      "volume": 3500,
+      "note": "82.4% target show-up rate on confirmed + walk-ins"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "task-001",
+    "title": "Sign Bilateral MoUs with 15 North & South Campus DU Cultural Societies",
+    "description": "Establish formal festival partnership agreements with Hansraj, Hindu, Miranda House, SRCC, KMC, and Venkateshwara. Provide contingent bus transit and backstage artist passes.",
+    "owner_name": "Meera Iyer",
+    "campaign_id": "C04",
+    "priority": "urgent",
+    "status": "in_progress",
+    "due_date": "2026-03-25",
+    "created_by": "growth_apm"
+  },
+  {
+    "id": "task-002",
+    "title": "Deploy 'Squad Pass' WhatsApp Referral Flow with QR Generator",
+    "description": "Configure WhatsApp Cloud API webhook to generate unique referral links upon registration. Trigger instant fast-track VIP pass when 3 friends register.",
+    "owner_name": "Dev Malhotra",
+    "campaign_id": "C05",
+    "priority": "high",
+    "status": "done",
+    "due_date": "2026-03-15",
+    "created_by": "growth_apm"
+  },
+  {
+    "id": "task-003",
+    "title": "Deprioritize Meta Broad Ad Spend & Restrict to 72h Retargeting",
+    "description": "Pause all top-of-funnel Instagram lookalike campaigns immediately. Reallocate ₹73,000 saved into Ambassador bus transport incentives.",
+    "owner_name": "Arjun Verma",
+    "campaign_id": "C02",
+    "priority": "high",
+    "status": "done",
+    "due_date": "2026-03-05",
+    "created_by": "ai_analyst"
+  },
+  {
+    "id": "task-004",
+    "title": "Recruit 50 College Micro-Creators with Performance-Based Contracts",
+    "description": "Sign agreement with student campus vloggers across DTU, NSUT, and IIIT-Delhi. Pay ₹50 per verified gate admission; zero upfront fixed retainers.",
+    "owner_name": "Nisha Rao",
+    "campaign_id": "C03",
+    "priority": "high",
+    "status": "in_progress",
+    "due_date": "2026-03-28",
+    "created_by": "growth_apm"
+  },
+  {
+    "id": "task-005",
+    "title": "Finalize Mandi House & Supreme Court Metro Shuttle Routing",
+    "description": "Coordinate with EV bus sponsor (Mosaic Mobility) for continuous 10-minute frequency shuttles between Pragati Maidan gates and nearest metro stations.",
+    "owner_name": "Meera Iyer",
+    "campaign_id": "C04",
+    "priority": "medium",
+    "status": "todo",
+    "due_date": "2026-04-02",
+    "created_by": "growth_apm"
+  },
+  {
+    "id": "task-006",
+    "title": "Configure Pre-Festival Seat Reconfirmation Push for Waitlisted Cohort",
+    "description": "Schedule automated WhatsApp reconfirmation at T-72 hours. Release unconfirmed tickets to the 88+ waitlisted students immediately.",
+    "owner_name": "Dev Malhotra",
+    "campaign_id": "C01",
+    "priority": "urgent",
+    "status": "todo",
+    "due_date": "2026-04-07",
+    "created_by": "ai_analyst"
+  }
+]

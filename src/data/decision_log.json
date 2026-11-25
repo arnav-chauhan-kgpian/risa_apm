@@ -1,0 +1,55 @@
+[
+  {
+    "id": "dec-001",
+    "category": "budget_reallocation",
+    "action": "Cut Paid Social budget by ₹73,000 (-78.5%) and reallocate to College Partnerships & Ambassadors",
+    "rationale": "Historical audit proved Paid Social (C02) was a high-CAC drain (₹273.53 CAC, 41.4% no-show rate). College Partnerships delivered attendees at ₹80.52 CAC with 91.67% show-up.",
+    "expected_impact": "Generates +380 incremental verified attendees within existing ₹300k budget ceiling.",
+    "actor": "growth_apm",
+    "timestamp": "2026-03-01T10:00:00+05:30",
+    "details": {
+      "source_channel": "C02",
+      "dest_channels": ["C04", "C01", "C05"],
+      "amount_inr": 73000
+    }
+  },
+  {
+    "id": "dec-002",
+    "category": "channel_scale",
+    "action": "Double Ambassador program target from 20 to 50 colleges across Delhi NCR",
+    "rationale": "Empirical show-up rate was 81.25% with ₹107.69 CAC. High trust, peer-driven acquisition in university hostels.",
+    "expected_impact": "Scale ambassador-attributed attendees from 390 to 450+.",
+    "actor": "growth_apm",
+    "timestamp": "2026-03-05T14:30:00+05:30",
+    "details": {
+      "channel": "C01",
+      "budget_increase_inr": 23000
+    }
+  },
+  {
+    "id": "dec-003",
+    "category": "experiment_decision",
+    "action": "Scale WhatsApp 1-Click QR Delivery across all registration confirmation flows",
+    "rationale": "Experiment EXP-001 demonstrated an interim 84.5% show-up rate (+7.5% over historical baseline) due to instant pass availability in chat.",
+    "expected_impact": "Reduces projected no-show volume by ~180 attendees.",
+    "actor": "ai_copilot",
+    "timestamp": "2026-03-12T16:00:00+05:30",
+    "details": {
+      "experiment_id": "exp-001",
+      "rollout_percentage": 100
+    }
+  },
+  {
+    "id": "dec-004",
+    "category": "channel_pause",
+    "action": "Terminate Fixed-Retainer Creator Contracts in favor of Cost-Per-Attendee (CPA) Payouts",
+    "rationale": "C03 yielded the worst CAC in 2025 (₹337.14) because influencers posted once without driving physical attendance. CPA aligns incentives directly with gate check-ins.",
+    "expected_impact": "Slashes creator CAC from ₹337 to under ₹140.",
+    "actor": "growth_apm",
+    "timestamp": "2026-03-18T11:15:00+05:30",
+    "details": {
+      "channel": "C03",
+      "payout_model": "₹50 per verified gate scan"
+    }
+  }
+]

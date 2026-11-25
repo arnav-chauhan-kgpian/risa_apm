@@ -1,0 +1,1111 @@
+{
+  "event": {
+    "name": "CampusFest 2025",
+    "history_start": "2025-01-15",
+    "history_end": "2025-04-20",
+    "event_dates": "12\u201313 April 2025",
+    "timezone": "Asia/Kolkata (+05:30)",
+    "currency": "INR"
+  },
+  "targets": [
+    {
+      "version": "Attendee launch plan",
+      "effective_at": "2025-01-15 09:00:00",
+      "people_goal": 3200,
+      "registration_goal": 2800,
+      "attendee_goal": 1800,
+      "budget_inr": 240000
+    },
+    {
+      "version": "Attendee revised plan",
+      "effective_at": "2025-03-15 09:00:00",
+      "people_goal": 3600,
+      "registration_goal": 3200,
+      "attendee_goal": 2200,
+      "budget_inr": 300000
+    }
+  ],
+  "actuals_summary": {
+    "total_spend_inr": 274000,
+    "revised_budget_inr": 300000,
+    "budget_variance_inr": 26000,
+    "identified_external_people": 3625,
+    "external_registrations": 2800,
+    "external_confirmed_registrations": 2500,
+    "verified_external_attendees": 2050,
+    "campaign_attributed_attendees": 1925,
+    "walk_in_attendees": 125,
+    "blended_show_up_rate": 77.0,
+    "blended_no_show_rate": 23.0,
+    "blended_attendee_cac": 133.66,
+    "campaign_attendee_cac": 142.34
+  },
+  "campaigns": [
+    {
+      "id": "C01",
+      "name": "Campus Ambassadors",
+      "channel": "ambassadors",
+      "owner_name": "Meera Iyer",
+      "target_audience": "Students hearing about the event through peer representatives",
+      "objective": "Turn peer conversations into identified interest and completed registrations",
+      "impressions": 136929,
+      "clicks": 4862,
+      "landing_page_sessions": 3685,
+      "registration_starts": 968,
+      "marketing_spend_inr": 42000.0,
+      "leads_acquired": 600,
+      "registrations_created": 520,
+      "confirmed_registrations": 480,
+      "verified_attendees": 390,
+      "ctr": 3.55,
+      "cpc": 8.64,
+      "cac_lead": 70.0,
+      "cac_confirmed": 87.5,
+      "cac_attendee": 107.69,
+      "show_up_rate": 81.25,
+      "no_show_rate": 18.75,
+      "status": "optimize"
+    },
+    {
+      "id": "C02",
+      "name": "Paid Social",
+      "channel": "paid_social",
+      "owner_name": "Arjun Verma",
+      "target_audience": "Students discovering the event through paid social content",
+      "objective": "Acquire new interest and test progression from clicks to registration",
+      "impressions": 325693,
+      "clicks": 6867,
+      "landing_page_sessions": 5282,
+      "registration_starts": 1145,
+      "marketing_spend_inr": 93000.0,
+      "leads_acquired": 960,
+      "registrations_created": 680,
+      "confirmed_registrations": 580,
+      "verified_attendees": 340,
+      "ctr": 2.11,
+      "cpc": 13.54,
+      "cac_lead": 96.88,
+      "cac_confirmed": 160.34,
+      "cac_attendee": 273.53,
+      "show_up_rate": 58.62,
+      "no_show_rate": 41.38,
+      "status": "deprioritize"
+    },
+    {
+      "id": "C03",
+      "name": "Creator Partners",
+      "channel": "creators",
+      "owner_name": "Nisha Rao",
+      "target_audience": "Students engaging with creator-led event content",
+      "objective": "Move creator-content engagement toward programme exploration and registration",
+      "impressions": 209666,
+      "clicks": 5274,
+      "landing_page_sessions": 4066,
+      "registration_starts": 720,
+      "marketing_spend_inr": 59000.0,
+      "leads_acquired": 490,
+      "registrations_created": 350,
+      "confirmed_registrations": 290,
+      "verified_attendees": 175,
+      "ctr": 2.52,
+      "cpc": 11.19,
+      "cac_lead": 120.41,
+      "cac_confirmed": 203.45,
+      "cac_attendee": 337.14,
+      "show_up_rate": 60.34,
+      "no_show_rate": 39.66,
+      "status": "deprioritize"
+    },
+    {
+      "id": "C04",
+      "name": "College Partnerships",
+      "channel": "college_partners",
+      "owner_name": "Meera Iyer",
+      "target_audience": "College clubs and groups exploring participation together",
+      "objective": "Help group organizers progress from programme questions to confirmed attendance",
+      "impressions": 150205,
+      "clicks": 6736,
+      "landing_page_sessions": 5246,
+      "registration_starts": 841,
+      "marketing_spend_inr": 31000.0,
+      "leads_acquired": 500,
+      "registrations_created": 450,
+      "confirmed_registrations": 420,
+      "verified_attendees": 385,
+      "ctr": 4.48,
+      "cpc": 4.6,
+      "cac_lead": 62.0,
+      "cac_confirmed": 73.81,
+      "cac_attendee": 80.52,
+      "show_up_rate": 91.67,
+      "no_show_rate": 8.33,
+      "status": "scale"
+    },
+    {
+      "id": "C05",
+      "name": "Student Referrals",
+      "channel": "referrals",
+      "owner_name": "Dev Malhotra",
+      "target_audience": "Friends invited by already interested students",
+      "objective": "Convert invited friends while tracking registration completion",
+      "impressions": 72438,
+      "clicks": 3453,
+      "landing_page_sessions": 2575,
+      "registration_starts": 679,
+      "marketing_spend_inr": 19000.0,
+      "leads_acquired": 410,
+      "registrations_created": 350,
+      "confirmed_registrations": 320,
+      "verified_attendees": 275,
+      "ctr": 4.77,
+      "cpc": 5.5,
+      "cac_lead": 46.34,
+      "cac_confirmed": 59.38,
+      "cac_attendee": 69.09,
+      "show_up_rate": 85.94,
+      "no_show_rate": 14.06,
+      "status": "scale"
+    },
+    {
+      "id": "C06",
+      "name": "Organic Search",
+      "channel": "organic",
+      "owner_name": "Arjun Verma",
+      "target_audience": "People actively searching for event information",
+      "objective": "Help information-seeking visitors find details and complete registration",
+      "impressions": 68402,
+      "clicks": 2404,
+      "landing_page_sessions": 1893,
+      "registration_starts": 714,
+      "marketing_spend_inr": 14000.0,
+      "leads_acquired": 290,
+      "registrations_created": 250,
+      "confirmed_registrations": 225,
+      "verified_attendees": 195,
+      "ctr": 3.51,
+      "cpc": 5.82,
+      "cac_lead": 48.28,
+      "cac_confirmed": 62.22,
+      "cac_attendee": 71.79,
+      "show_up_rate": 86.67,
+      "no_show_rate": 13.33,
+      "status": "scale"
+    },
+    {
+      "id": "C07",
+      "name": "Community Groups",
+      "channel": "community",
+      "owner_name": "Nisha Rao",
+      "target_audience": "Members of student interest and community groups",
+      "objective": "Nurture community interest without over-contacting people who opt out",
+      "impressions": 65682,
+      "clicks": 2474,
+      "landing_page_sessions": 1898,
+      "registration_starts": 481,
+      "marketing_spend_inr": 16000.0,
+      "leads_acquired": 250,
+      "registrations_created": 200,
+      "confirmed_registrations": 185,
+      "verified_attendees": 165,
+      "ctr": 3.77,
+      "cpc": 6.47,
+      "cac_lead": 64.0,
+      "cac_confirmed": 86.49,
+      "cac_attendee": 96.97,
+      "show_up_rate": 89.19,
+      "no_show_rate": 10.81,
+      "status": "scale"
+    },
+    {
+      "id": "WALK_IN",
+      "name": "Venue Gate Direct (Walk-ins)",
+      "channel": "walk_in",
+      "owner_name": "Venue Operations",
+      "target_audience": "Campus & transit walk-ins",
+      "objective": "Open gate admission for accompanied peers",
+      "impressions": 0,
+      "clicks": 0,
+      "landing_page_sessions": 0,
+      "registration_starts": 0,
+      "marketing_spend_inr": 0,
+      "leads_acquired": 125,
+      "registrations_created": 0,
+      "confirmed_registrations": 0,
+      "verified_attendees": 125,
+      "ctr": 0,
+      "cpc": 0,
+      "cac_lead": 0,
+      "cac_confirmed": 0,
+      "cac_attendee": 0,
+      "show_up_rate": 100.0,
+      "no_show_rate": 0.0,
+      "status": "organic"
+    }
+  ],
+  "funnel": [
+    {
+      "stage": "Platform Impressions",
+      "volume": 1029015,
+      "conversion_from_prev": 100.0,
+      "dropoff_rate": 0.0,
+      "note": "Anonymous ad impressions"
+    },
+    {
+      "stage": "Ad Clicks",
+      "volume": 32070,
+      "conversion_from_prev": 3.12,
+      "dropoff_rate": 96.88,
+      "note": "Click-through traffic"
+    },
+    {
+      "stage": "Landing Page Sessions",
+      "volume": 24645,
+      "conversion_from_prev": 76.85,
+      "dropoff_rate": 23.15,
+      "note": "Website visitors"
+    },
+    {
+      "stage": "Identified External People",
+      "volume": 3625,
+      "conversion_from_prev": 14.71,
+      "dropoff_rate": 85.29,
+      "note": "Unique identified leads (Goal: 3,600)"
+    },
+    {
+      "stage": "External Registrations",
+      "volume": 2800,
+      "conversion_from_prev": 77.24,
+      "dropoff_rate": 22.76,
+      "note": "Completed forms (Goal: 3,200)"
+    },
+    {
+      "stage": "Confirmed Registrations",
+      "volume": 2500,
+      "conversion_from_prev": 89.29,
+      "dropoff_rate": 10.71,
+      "note": "Confirmed as of 20 Apr snapshot"
+    },
+    {
+      "stage": "Verified Physical Attendees",
+      "volume": 2050,
+      "conversion_from_prev": 82.0,
+      "dropoff_rate": 18.0,
+      "note": "Admitted & verified humans (Goal: 2,200)"
+    }
+  ],
+  "daily_curve": [
+    {
+      "date": "2025-01-20",
+      "spend": 1400.0,
+      "cumulative_spend": 1400.0,
+      "impressions": 772,
+      "clicks": 26,
+      "sessions": 19,
+      "reg_starts": 9
+    },
+    {
+      "date": "2025-01-21",
+      "spend": 0.0,
+      "cumulative_spend": 1400.0,
+      "impressions": 622,
+      "clicks": 24,
+      "sessions": 21,
+      "reg_starts": 13
+    },
+    {
+      "date": "2025-01-22",
+      "spend": 0.0,
+      "cumulative_spend": 1400.0,
+      "impressions": 782,
+      "clicks": 24,
+      "sessions": 24,
+      "reg_starts": 9
+    },
+    {
+      "date": "2025-01-23",
+      "spend": 0.0,
+      "cumulative_spend": 1400.0,
+      "impressions": 1041,
+      "clicks": 36,
+      "sessions": 28,
+      "reg_starts": 5
+    },
+    {
+      "date": "2025-01-24",
+      "spend": 0.0,
+      "cumulative_spend": 1400.0,
+      "impressions": 960,
+      "clicks": 24,
+      "sessions": 21,
+      "reg_starts": 10
+    },
+    {
+      "date": "2025-01-25",
+      "spend": 4300.0,
+      "cumulative_spend": 5700.0,
+      "impressions": 2821,
+      "clicks": 92,
+      "sessions": 73,
+      "reg_starts": 30
+    },
+    {
+      "date": "2025-01-26",
+      "spend": 0.0,
+      "cumulative_spend": 5700.0,
+      "impressions": 2829,
+      "clicks": 80,
+      "sessions": 55,
+      "reg_starts": 14
+    },
+    {
+      "date": "2025-01-27",
+      "spend": 2100.0,
+      "cumulative_spend": 7800.0,
+      "impressions": 2142,
+      "clicks": 82,
+      "sessions": 73,
+      "reg_starts": 24
+    },
+    {
+      "date": "2025-01-28",
+      "spend": 3150.0,
+      "cumulative_spend": 10950.0,
+      "impressions": 3664,
+      "clicks": 145,
+      "sessions": 128,
+      "reg_starts": 28
+    },
+    {
+      "date": "2025-01-29",
+      "spend": 0.0,
+      "cumulative_spend": 10950.0,
+      "impressions": 3702,
+      "clicks": 165,
+      "sessions": 127,
+      "reg_starts": 32
+    },
+    {
+      "date": "2025-01-30",
+      "spend": 0.0,
+      "cumulative_spend": 10950.0,
+      "impressions": 4758,
+      "clicks": 169,
+      "sessions": 133,
+      "reg_starts": 31
+    },
+    {
+      "date": "2025-01-31",
+      "spend": 0.0,
+      "cumulative_spend": 10950.0,
+      "impressions": 4050,
+      "clicks": 161,
+      "sessions": 119,
+      "reg_starts": 27
+    },
+    {
+      "date": "2025-02-01",
+      "spend": 16050.0,
+      "cumulative_spend": 27000.0,
+      "impressions": 9219,
+      "clicks": 353,
+      "sessions": 259,
+      "reg_starts": 37
+    },
+    {
+      "date": "2025-02-02",
+      "spend": 0.0,
+      "cumulative_spend": 27000.0,
+      "impressions": 10622,
+      "clicks": 347,
+      "sessions": 246,
+      "reg_starts": 66
+    },
+    {
+      "date": "2025-02-03",
+      "spend": 0.0,
+      "cumulative_spend": 27000.0,
+      "impressions": 10328,
+      "clicks": 244,
+      "sessions": 193,
+      "reg_starts": 43
+    },
+    {
+      "date": "2025-02-04",
+      "spend": 4725.0,
+      "cumulative_spend": 31725.0,
+      "impressions": 10650,
+      "clicks": 342,
+      "sessions": 251,
+      "reg_starts": 52
+    },
+    {
+      "date": "2025-02-05",
+      "spend": 0.0,
+      "cumulative_spend": 31725.0,
+      "impressions": 7567,
+      "clicks": 291,
+      "sessions": 233,
+      "reg_starts": 52
+    },
+    {
+      "date": "2025-02-06",
+      "spend": 0.0,
+      "cumulative_spend": 31725.0,
+      "impressions": 8647,
+      "clicks": 299,
+      "sessions": 210,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-02-07",
+      "spend": 14400.0,
+      "cumulative_spend": 46125.0,
+      "impressions": 8369,
+      "clicks": 270,
+      "sessions": 194,
+      "reg_starts": 48
+    },
+    {
+      "date": "2025-02-08",
+      "spend": 2100.0,
+      "cumulative_spend": 48225.0,
+      "impressions": 11069,
+      "clicks": 288,
+      "sessions": 227,
+      "reg_starts": 56
+    },
+    {
+      "date": "2025-02-09",
+      "spend": 0.0,
+      "cumulative_spend": 48225.0,
+      "impressions": 7929,
+      "clicks": 304,
+      "sessions": 235,
+      "reg_starts": 57
+    },
+    {
+      "date": "2025-02-10",
+      "spend": 6100.0,
+      "cumulative_spend": 54325.0,
+      "impressions": 11189,
+      "clicks": 393,
+      "sessions": 310,
+      "reg_starts": 63
+    },
+    {
+      "date": "2025-02-11",
+      "spend": 0.0,
+      "cumulative_spend": 54325.0,
+      "impressions": 12851,
+      "clicks": 426,
+      "sessions": 323,
+      "reg_starts": 76
+    },
+    {
+      "date": "2025-02-12",
+      "spend": 8400.0,
+      "cumulative_spend": 62725.0,
+      "impressions": 15864,
+      "clicks": 435,
+      "sessions": 328,
+      "reg_starts": 64
+    },
+    {
+      "date": "2025-02-13",
+      "spend": 0.0,
+      "cumulative_spend": 62725.0,
+      "impressions": 14287,
+      "clicks": 381,
+      "sessions": 303,
+      "reg_starts": 77
+    },
+    {
+      "date": "2025-02-14",
+      "spend": 0.0,
+      "cumulative_spend": 62725.0,
+      "impressions": 15233,
+      "clicks": 410,
+      "sessions": 306,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-02-15",
+      "spend": 10750.0,
+      "cumulative_spend": 73475.0,
+      "impressions": 13971,
+      "clicks": 541,
+      "sessions": 436,
+      "reg_starts": 77
+    },
+    {
+      "date": "2025-02-16",
+      "spend": 0.0,
+      "cumulative_spend": 73475.0,
+      "impressions": 13872,
+      "clicks": 521,
+      "sessions": 390,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-02-17",
+      "spend": 17325.0,
+      "cumulative_spend": 90800.0,
+      "impressions": 14879,
+      "clicks": 485,
+      "sessions": 372,
+      "reg_starts": 81
+    },
+    {
+      "date": "2025-02-18",
+      "spend": 0.0,
+      "cumulative_spend": 90800.0,
+      "impressions": 16622,
+      "clicks": 466,
+      "sessions": 352,
+      "reg_starts": 86
+    },
+    {
+      "date": "2025-02-19",
+      "spend": 0.0,
+      "cumulative_spend": 90800.0,
+      "impressions": 17651,
+      "clicks": 490,
+      "sessions": 377,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-02-20",
+      "spend": 4500.0,
+      "cumulative_spend": 95300.0,
+      "impressions": 16941,
+      "clicks": 429,
+      "sessions": 335,
+      "reg_starts": 82
+    },
+    {
+      "date": "2025-02-21",
+      "spend": 0.0,
+      "cumulative_spend": 95300.0,
+      "impressions": 14430,
+      "clicks": 526,
+      "sessions": 427,
+      "reg_starts": 78
+    },
+    {
+      "date": "2025-02-22",
+      "spend": 0.0,
+      "cumulative_spend": 95300.0,
+      "impressions": 13421,
+      "clicks": 534,
+      "sessions": 416,
+      "reg_starts": 86
+    },
+    {
+      "date": "2025-02-23",
+      "spend": 6450.0,
+      "cumulative_spend": 101750.0,
+      "impressions": 13865,
+      "clicks": 516,
+      "sessions": 383,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-02-24",
+      "spend": 9150.0,
+      "cumulative_spend": 110900.0,
+      "impressions": 14267,
+      "clicks": 478,
+      "sessions": 347,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-02-25",
+      "spend": 0.0,
+      "cumulative_spend": 110900.0,
+      "impressions": 14094,
+      "clicks": 506,
+      "sessions": 389,
+      "reg_starts": 78
+    },
+    {
+      "date": "2025-02-26",
+      "spend": 2925.0,
+      "cumulative_spend": 113825.0,
+      "impressions": 15199,
+      "clicks": 543,
+      "sessions": 434,
+      "reg_starts": 81
+    },
+    {
+      "date": "2025-02-27",
+      "spend": 14400.0,
+      "cumulative_spend": 128225.0,
+      "impressions": 14733,
+      "clicks": 491,
+      "sessions": 365,
+      "reg_starts": 70
+    },
+    {
+      "date": "2025-02-28",
+      "spend": 7125.0,
+      "cumulative_spend": 135350.0,
+      "impressions": 16272,
+      "clicks": 455,
+      "sessions": 361,
+      "reg_starts": 76
+    },
+    {
+      "date": "2025-03-01",
+      "spend": 0.0,
+      "cumulative_spend": 135350.0,
+      "impressions": 14631,
+      "clicks": 437,
+      "sessions": 347,
+      "reg_starts": 75
+    },
+    {
+      "date": "2025-03-02",
+      "spend": 0.0,
+      "cumulative_spend": 135350.0,
+      "impressions": 14190,
+      "clicks": 453,
+      "sessions": 353,
+      "reg_starts": 61
+    },
+    {
+      "date": "2025-03-03",
+      "spend": 0.0,
+      "cumulative_spend": 135350.0,
+      "impressions": 15949,
+      "clicks": 439,
+      "sessions": 347,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-03-04",
+      "spend": 2100.0,
+      "cumulative_spend": 137450.0,
+      "impressions": 15276,
+      "clicks": 458,
+      "sessions": 364,
+      "reg_starts": 68
+    },
+    {
+      "date": "2025-03-05",
+      "spend": 9150.0,
+      "cumulative_spend": 146600.0,
+      "impressions": 14602,
+      "clicks": 497,
+      "sessions": 392,
+      "reg_starts": 55
+    },
+    {
+      "date": "2025-03-06",
+      "spend": 9375.0,
+      "cumulative_spend": 155975.0,
+      "impressions": 14988,
+      "clicks": 443,
+      "sessions": 338,
+      "reg_starts": 60
+    },
+    {
+      "date": "2025-03-07",
+      "spend": 0.0,
+      "cumulative_spend": 155975.0,
+      "impressions": 15533,
+      "clicks": 485,
+      "sessions": 342,
+      "reg_starts": 71
+    },
+    {
+      "date": "2025-03-08",
+      "spend": 2400.0,
+      "cumulative_spend": 158375.0,
+      "impressions": 13877,
+      "clicks": 411,
+      "sessions": 318,
+      "reg_starts": 55
+    },
+    {
+      "date": "2025-03-09",
+      "spend": 14400.0,
+      "cumulative_spend": 172775.0,
+      "impressions": 15455,
+      "clicks": 440,
+      "sessions": 335,
+      "reg_starts": 60
+    },
+    {
+      "date": "2025-03-10",
+      "spend": 0.0,
+      "cumulative_spend": 172775.0,
+      "impressions": 14523,
+      "clicks": 377,
+      "sessions": 290,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-03-11",
+      "spend": 4725.0,
+      "cumulative_spend": 177500.0,
+      "impressions": 13831,
+      "clicks": 381,
+      "sessions": 277,
+      "reg_starts": 78
+    },
+    {
+      "date": "2025-03-12",
+      "spend": 0.0,
+      "cumulative_spend": 177500.0,
+      "impressions": 12265,
+      "clicks": 380,
+      "sessions": 292,
+      "reg_starts": 68
+    },
+    {
+      "date": "2025-03-13",
+      "spend": 9150.0,
+      "cumulative_spend": 186650.0,
+      "impressions": 14253,
+      "clicks": 405,
+      "sessions": 315,
+      "reg_starts": 85
+    },
+    {
+      "date": "2025-03-14",
+      "spend": 2925.0,
+      "cumulative_spend": 189575.0,
+      "impressions": 17195,
+      "clicks": 454,
+      "sessions": 342,
+      "reg_starts": 81
+    },
+    {
+      "date": "2025-03-15",
+      "spend": 0.0,
+      "cumulative_spend": 189575.0,
+      "impressions": 15493,
+      "clicks": 467,
+      "sessions": 362,
+      "reg_starts": 80
+    },
+    {
+      "date": "2025-03-16",
+      "spend": 3800.0,
+      "cumulative_spend": 193375.0,
+      "impressions": 15964,
+      "clicks": 521,
+      "sessions": 404,
+      "reg_starts": 90
+    },
+    {
+      "date": "2025-03-17",
+      "spend": 4300.0,
+      "cumulative_spend": 197675.0,
+      "impressions": 15423,
+      "clicks": 477,
+      "sessions": 359,
+      "reg_starts": 84
+    },
+    {
+      "date": "2025-03-18",
+      "spend": 4725.0,
+      "cumulative_spend": 202400.0,
+      "impressions": 16066,
+      "clicks": 459,
+      "sessions": 360,
+      "reg_starts": 92
+    },
+    {
+      "date": "2025-03-19",
+      "spend": 9600.0,
+      "cumulative_spend": 212000.0,
+      "impressions": 16123,
+      "clicks": 468,
+      "sessions": 365,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-03-20",
+      "spend": 0.0,
+      "cumulative_spend": 212000.0,
+      "impressions": 13983,
+      "clicks": 465,
+      "sessions": 372,
+      "reg_starts": 90
+    },
+    {
+      "date": "2025-03-21",
+      "spend": 0.0,
+      "cumulative_spend": 212000.0,
+      "impressions": 15491,
+      "clicks": 492,
+      "sessions": 363,
+      "reg_starts": 105
+    },
+    {
+      "date": "2025-03-22",
+      "spend": 6100.0,
+      "cumulative_spend": 218100.0,
+      "impressions": 15230,
+      "clicks": 470,
+      "sessions": 345,
+      "reg_starts": 96
+    },
+    {
+      "date": "2025-03-23",
+      "spend": 1950.0,
+      "cumulative_spend": 220050.0,
+      "impressions": 14849,
+      "clicks": 487,
+      "sessions": 389,
+      "reg_starts": 82
+    },
+    {
+      "date": "2025-03-24",
+      "spend": 1600.0,
+      "cumulative_spend": 221650.0,
+      "impressions": 15944,
+      "clicks": 433,
+      "sessions": 357,
+      "reg_starts": 90
+    },
+    {
+      "date": "2025-03-25",
+      "spend": 3150.0,
+      "cumulative_spend": 224800.0,
+      "impressions": 13913,
+      "clicks": 432,
+      "sessions": 309,
+      "reg_starts": 92
+    },
+    {
+      "date": "2025-03-26",
+      "spend": 0.0,
+      "cumulative_spend": 224800.0,
+      "impressions": 13945,
+      "clicks": 495,
+      "sessions": 388,
+      "reg_starts": 96
+    },
+    {
+      "date": "2025-03-27",
+      "spend": 0.0,
+      "cumulative_spend": 224800.0,
+      "impressions": 14355,
+      "clicks": 448,
+      "sessions": 314,
+      "reg_starts": 96
+    },
+    {
+      "date": "2025-03-28",
+      "spend": 5700.0,
+      "cumulative_spend": 230500.0,
+      "impressions": 15579,
+      "clicks": 460,
+      "sessions": 355,
+      "reg_starts": 97
+    },
+    {
+      "date": "2025-03-29",
+      "spend": 9600.0,
+      "cumulative_spend": 240100.0,
+      "impressions": 16881,
+      "clicks": 454,
+      "sessions": 346,
+      "reg_starts": 96
+    },
+    {
+      "date": "2025-03-30",
+      "spend": 0.0,
+      "cumulative_spend": 240100.0,
+      "impressions": 17291,
+      "clicks": 439,
+      "sessions": 340,
+      "reg_starts": 87
+    },
+    {
+      "date": "2025-03-31",
+      "spend": 8050.0,
+      "cumulative_spend": 248150.0,
+      "impressions": 14718,
+      "clicks": 493,
+      "sessions": 367,
+      "reg_starts": 100
+    },
+    {
+      "date": "2025-04-01",
+      "spend": 4750.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 17722,
+      "clicks": 490,
+      "sessions": 373,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-04-02",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 14736,
+      "clicks": 452,
+      "sessions": 348,
+      "reg_starts": 93
+    },
+    {
+      "date": "2025-04-03",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 15881,
+      "clicks": 486,
+      "sessions": 378,
+      "reg_starts": 78
+    },
+    {
+      "date": "2025-04-04",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 15108,
+      "clicks": 432,
+      "sessions": 356,
+      "reg_starts": 89
+    },
+    {
+      "date": "2025-04-05",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 14057,
+      "clicks": 486,
+      "sessions": 379,
+      "reg_starts": 104
+    },
+    {
+      "date": "2025-04-06",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 15824,
+      "clicks": 478,
+      "sessions": 385,
+      "reg_starts": 83
+    },
+    {
+      "date": "2025-04-07",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 15091,
+      "clicks": 557,
+      "sessions": 438,
+      "reg_starts": 75
+    },
+    {
+      "date": "2025-04-08",
+      "spend": 0.0,
+      "cumulative_spend": 252900.0,
+      "impressions": 14167,
+      "clicks": 455,
+      "sessions": 350,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-04-09",
+      "spend": 27600.0,
+      "cumulative_spend": 280500.0,
+      "impressions": 16425,
+      "clicks": 464,
+      "sessions": 368,
+      "reg_starts": 73
+    },
+    {
+      "date": "2025-04-10",
+      "spend": -4000.0,
+      "cumulative_spend": 276500.0,
+      "impressions": 15059,
+      "clicks": 497,
+      "sessions": 355,
+      "reg_starts": 60
+    },
+    {
+      "date": "2025-04-11",
+      "spend": 0.0,
+      "cumulative_spend": 276500.0,
+      "impressions": 14945,
+      "clicks": 461,
+      "sessions": 345,
+      "reg_starts": 22
+    },
+    {
+      "date": "2025-04-16",
+      "spend": -2000.0,
+      "cumulative_spend": 274500.0,
+      "impressions": 0,
+      "clicks": 0,
+      "sessions": 0,
+      "reg_starts": 0
+    },
+    {
+      "date": "2025-04-18",
+      "spend": -500.0,
+      "cumulative_spend": 274000.0,
+      "impressions": 0,
+      "clicks": 0,
+      "sessions": 0,
+      "reg_starts": 0
+    }
+  ],
+  "attendance_pattern": {
+    "total_unique_attendees": 2050,
+    "attended_day_1_only": 705,
+    "attended_day_2_only": 620,
+    "attended_both_days": 725,
+    "total_day_1_unique": 1430,
+    "total_day_2_unique": 1345,
+    "total_admission_events": 3250
+  },
+  "sponsor_context": {
+    "total_brands": 180,
+    "confirmed_partnerships": 24,
+    "total_confirmed_value_inr": 2240000.0,
+    "cash_confirmed_value_inr": 2000000.0,
+    "in_kind_confirmed_value_inr": 240000.0,
+    "cash_partnerships_count": 20,
+    "in_kind_partnerships_count": 4,
+    "activations": [
+      {
+        "brand": "Beardo",
+        "attendee_campaign_id": "C03",
+        "attendee_campaign_name": "Creator Partners",
+        "note": "Sponsor-supported creator activation (associational)"
+      },
+      {
+        "brand": "Mosaic Mobility",
+        "attendee_campaign_id": "C04",
+        "attendee_campaign_name": "College Partnerships",
+        "note": "Sponsor-supported college activation (associational)"
+      },
+      {
+        "brand": "Maple Devices",
+        "attendee_campaign_id": "C07",
+        "attendee_campaign_name": "Community Groups",
+        "note": "Sponsor-supported community activation (associational)"
+      }
+    ]
+  },
+  "audit_metadata": {
+    "raw_people_rows": 3685,
+    "external_people": 3625,
+    "internal_people": 40,
+    "staff_people": 10,
+    "test_people": 10,
+    "raw_marketing_rows": 483,
+    "unique_activity_ids": 481,
+    "duplicate_activity_count": 2,
+    "raw_interaction_rows": 11650,
+    "raw_registration_rows": 2840,
+    "raw_history_rows": 5911,
+    "unique_history_ids": 5907,
+    "duplicate_history_count": 4,
+    "raw_checkin_rows": 3390,
+    "unique_checkin_events": 3370,
+    "duplicate_checkin_count": 20,
+    "snapshot_date": "2025-04-20"
+  }
+}
