@@ -1,8 +1,8 @@
-import { config } from 'dotenv';
+import dotenv from 'dotenv';
 import { getSupabaseServer } from '@/lib/supabase-server';
 
 // Load environment from .env.local (mirrors Vercel settings)
-config({ path: '.env.local' });
+dotenv.config({ path: '.env.local' });
 
 async function main() {
   const supabase = getSupabaseServer();
