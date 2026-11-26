@@ -7,7 +7,7 @@ let cachedClient: SupabaseClient | null = null;
  * Returns null if Supabase credentials are not configured.
  */
 export function getSupabaseServer(): SupabaseClient | null {
-  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const url = process.env.SUPABASE_URL;
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
   if (!url || !serviceKey || url.includes('your-project-ref') || serviceKey.includes('your-supabase')) {

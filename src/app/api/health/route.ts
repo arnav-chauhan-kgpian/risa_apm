@@ -1,6 +1,4 @@
 import { NextResponse } from 'next/server';
-import { config } from 'dotenv';
-config();
 import { getSupabaseServer } from '@/lib/supabase-server';
 import { getGroqConfig } from '@/lib/ai-provider';
 
