@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import { useAppState } from './AppContext';
 import { 
   LayoutDashboard, 
@@ -14,7 +14,8 @@ import {
   Sparkle,
   ArrowRight,
   ShieldCheck,
-  TrendingUp
+  TrendingUp,
+  RotateCcw
 } from 'lucide-react';
 
 const NAV_ITEMS = [
@@ -28,7 +29,9 @@ const NAV_ITEMS = [
 ];
 
 export function Sidebar() {
-  const { currentContext, setContext, activeTab, setActiveTab } = useAppState();
+  const { currentContext, setContext, activeTab, setActiveTab, restoreBaseline } = useAppState();
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [resetting, setResetting] = useState(false);
 
   return (
     <aside className="w-64 bg-[#0B132B] text-slate-300 flex flex-col border-r border-slate-800/80 min-h-screen select-none shrink-0">
@@ -124,9 +127,39 @@ export function Sidebar() {
           </span>
           <span className="text-[10px] text-slate-400">v1.2.0</span>
         </div>
-        <p className="text-[10px] text-slate-400 leading-normal">
+        <p className="text-[10px] text-slate-400 leading-normal mb-2">
           Deduplicated • Zero Leakage • Stable Keys
         </p>
+        {!confirmReset ? (
+          <button
+            onClick={() => setConfirmReset(true)}
+            className="w-full flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-md bg-slate-800/70 hover:bg-slate-800 text-slate-300 text-[11px] font-medium transition border border-slate-700/60"
+          >
+            <RotateCcw className="w-3 h-3" />
+            <span>Restore Demo Baseline</span>
+          </button>
+        ) : (
+          <div className="flex gap-1.5">
+            <button
+              disabled={resetting}
+              onClick={async () => {
+                setResetting(true);
+                await restoreBaseline();
+                setResetting(false);
+                setConfirmReset(false);
+              }}
+              className="flex-1 py-1 px-2 rounded bg-amber-600 hover:bg-amber-500 text-white text-[10px] font-semibold"
+            >
+              {resetting ? 'Restoring...' : 'Confirm Reset'}
+            </button>
+            <button
+              onClick={() => setConfirmReset(false)}
+              className="py-1 px-2 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 text-[10px]"
+            >
+              Cancel
+            </button>
+          </div>
+        )}
       </div>
     </aside>
   );

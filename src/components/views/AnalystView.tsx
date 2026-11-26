@@ -23,6 +23,8 @@ interface ChatMessage {
   text: string;
   timestamp: string;
   model?: string;
+  proposedAction?: any;
+  actionConfirmed?: boolean;
 }
 
 const PRESET_PROMPTS = [
@@ -35,7 +37,7 @@ const PRESET_PROMPTS = [
 ];
 
 export function AnalystView() {
-  const { addTask } = useAppState();
+  const { addTask, snapshotDate } = useAppState();
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: 'welcome',
@@ -86,7 +88,8 @@ Select a recommended question below or query me directly on funnel math, channel
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           message: textToSend,
-          conversationHistory: messages.slice(-6)
+          conversationHistory: messages.slice(-6),
+          snapshotDate,
         })
       });
 
@@ -99,7 +102,8 @@ Select a recommended question below or query me directly on funnel math, channel
             sender: 'assistant',
             text: data.reply,
             timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
-            model: data.model || 'Grounded Engine'
+            model: data.model || 'Groq Grounded Engine',
+            proposedAction: data.proposedAction,
           }
         ]);
       } else {
@@ -158,7 +162,7 @@ Select a recommended question below or query me directly on funnel math, channel
           </span>
           <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200/60 font-semibold font-mono text-[11px]">
             <Cpu className="w-3 h-3" />
-            <span>Gemini 2.5 / Rule Engine</span>
+            <span>Groq gpt-oss-20b / Grounded</span>
           </span>
         </div>
       </div>
@@ -193,6 +197,43 @@ Select a recommended question below or query me directly on funnel math, channel
                 <div className="prose prose-xs max-w-none text-xs space-y-2 whitespace-pre-wrap">
                   {m.text}
                 </div>
+
+                {m.proposedAction && (
+                  <div className="mt-3 p-3 rounded-xl bg-slate-50 border border-blue-200 space-y-2 text-xs">
+                    <div className="font-semibold text-slate-900">Proposed Action (Confirmation Required)</div>
+                    <div className="text-slate-700"><strong>Title:</strong> {m.proposedAction.title}</div>
+                    <div className="text-slate-600"><strong>Owner:</strong> {m.proposedAction.owner_name} · <strong>Priority:</strong> {m.proposedAction.priority} · <strong>Due:</strong> {m.proposedAction.due_date}</div>
+                    <div className="text-slate-600"><strong>Expected Impact:</strong> {m.proposedAction.expected_impact}</div>
+                    {m.actionConfirmed ? (
+                      <div className="text-emerald-700 font-semibold flex items-center gap-1">
+                        <CheckCircle2 className="w-3.5 h-3.5" /> Confirmed & saved to Tasks
+                      </div>
+                    ) : (
+                      <button
+                        onClick={() => {
+                          const created = addTask({
+                            title: m.proposedAction.title,
+                            description: m.proposedAction.description || '',
+                            owner_name: m.proposedAction.owner_name || 'Growth APM',
+                            campaign_id: m.proposedAction.campaign_id,
+                            priority: m.proposedAction.priority || 'high',
+                            status: 'todo',
+                            due_date: m.proposedAction.due_date || '2026-03-15',
+                            created_by: 'ai_analyst',
+                          });
+                          setMessages((prev) =>
+                            prev.map((msg) => (msg.id === m.id ? { ...msg, actionConfirmed: true } : msg))
+                          );
+                          setTaskCreatedMsg(`Confirmed & persisted task: "${created.title}"`);
+                          setTimeout(() => setTaskCreatedMsg(null), 4000);
+                        }}
+                        className="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs transition"
+                      >
+                        Confirm & Create Task
+                      </button>
+                    )}
+                  </div>
+                )}
 
                 <div className={`mt-3 pt-2 border-t flex items-center justify-between text-[10px] ${
                   isUser ? 'border-blue-500/50 text-blue-200' : 'border-slate-100 text-slate-400'
