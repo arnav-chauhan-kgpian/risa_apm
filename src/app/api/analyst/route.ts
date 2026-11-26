@@ -41,6 +41,8 @@ export async function POST(req: NextRequest) {
 
     const { isConfigured, model } = getGroqConfig();
 
+    let groqErrorMessage: string | undefined;
+
     if (isConfigured) {
       try {
         const result = await askGroqWithTools({
@@ -58,7 +60,8 @@ export async function POST(req: NextRequest) {
           toolsUsed: result.toolsUsed,
         });
       } catch (groqError: any) {
-        console.warn('Groq API call failed, falling back to deterministic engine:', groqError?.message);
+        groqErrorMessage = groqError?.message || 'Unknown Groq error';
+        console.warn('Groq API call failed, falling back to deterministic engine:', groqErrorMessage);
       }
     }
 
@@ -67,9 +70,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       reply: fallback.reply,
       model: isConfigured
-        ? `FestPulse Deterministic Fallback (${model} unavailable)`
-        : 'FestPulse Deterministic Rule Engine (Grounded)',
+        ? `FestPulse Deterministic Fallback (${model} error)`
+        : 'FestPulse Deterministic Rule Engine (GROQ_API_KEY not set)',
       isLiveAI: false,
+      groqError: groqErrorMessage,
       proposedAction: fallback.proposedAction,
     });
   } catch (err: any) {

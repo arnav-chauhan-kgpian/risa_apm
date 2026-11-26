@@ -95,12 +95,13 @@ Select a recommended question below or query me directly on funnel math, channel
 
       const data = await res.json();
       if (data.reply) {
+        const errorNote = data.groqError ? `\n\n> ⚠️ *Groq fallback reason: ${data.groqError}*` : '';
         setMessages((prev) => [
           ...prev,
           {
             id: `ast-${Date.now()}`,
             sender: 'assistant',
-            text: data.reply,
+            text: `${data.reply}${errorNote}`,
             timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
             model: data.model || 'Groq Grounded Engine',
             proposedAction: data.proposedAction,

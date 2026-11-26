@@ -186,11 +186,11 @@ export function MethodologyView() {
         </div>
 
         <div className="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300 space-y-1">
-          <div className="text-slate-500 font-sans text-[11px] font-semibold">Environment Variables (.env.local)</div>
-          <div>NEXT_PUBLIC_SUPABASE_URL=https://your-ref.supabase.co</div>
-          <div>NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key</div>
+          <div className="text-slate-500 font-sans text-[11px] font-semibold">Server-Side Environment Variables (Vercel / .env.local)</div>
+          <div>GROQ_API_KEY=your-groq-api-key</div>
+          <div>GROQ_MODEL=openai/gpt-oss-20b</div>
+          <div>SUPABASE_URL=https://your-ref.supabase.co</div>
           <div>SUPABASE_SERVICE_ROLE_KEY=your-service-role-key</div>
-          <div>GEMINI_API_KEY=your-google-ai-studio-key</div>
         </div>
 
         <p className="text-[11px] text-slate-400">
